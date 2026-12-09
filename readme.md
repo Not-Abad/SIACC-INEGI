@@ -5,12 +5,32 @@
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Graficas-Matplotlib-11557C?style=for-the-badge)
 ![fpdf2](https://img.shields.io/badge/Reportes_PDF-fpdf2-B71C1C?style=for-the-badge)
-![Estado](https://img.shields.io/badge/Estado-En_Desarrollo-2EA44F?style=for-the-badge)
+![Estado](https://img.shields.io/badge/Estado-v1.0.0_Estable-2EA44F?style=for-the-badge)
 ![Materia](https://img.shields.io/badge/ITSX-Taller_de_Base_de_Datos-6E40C9?style=for-the-badge)
+[![YouTube](https://img.shields.io/badge/YouTube-Demo_v1.0.0-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=kEZhd51uEXk)
 
 ---
 
 Sistema de escritorio desarrollado en Python para la gestión, consulta multicriterio, análisis estadístico y generación de reportes en PDF sobre datos económicos del Directorio Estadístico Nacional de Unidades Económicas (**DENUE - INEGI**).
+
+---
+
+## Demostración del Sistema (v1.0.0)
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=kEZhd51uEXk" target="_blank">
+    <img src="https://img.youtube.com/vi/kEZhd51uEXk/hqdefault.jpg" alt="Demo v1.0.0 - Sistema de Gestión y Análisis de Datos Económicos (DENUE - INEGI) en Python" width="680" />
+  </a>
+  <p><em>Haz clic en la imagen para ver la demostración técnica completa en YouTube</em></p>
+</div>
+
+| Marca de tiempo | Módulo / Funcionalidad demostrada |
+| :--- | :--- |
+| [00:00](https://www.youtube.com/watch?v=kEZhd51uEXk&t=0s) | **Módulo 1 · Geografía y Territorialidad:** Jerarquía entidad-municipio-localidad, filtros `BETWEEN`, procedimientos almacenados y bajas controladas. |
+| [01:30](https://www.youtube.com/watch?v=kEZhd51uEXk&t=90s) | **Módulo 2 · Infraestructura Urbana:** Gestión de vialidades y asentamientos, consultas con `JOIN` de 6 tablas y auditoría automática. |
+| [02:59](https://www.youtube.com/watch?v=kEZhd51uEXk&t=179s) | **Módulo 3 · Clasificación Económica:** Operaciones CRUD de giros económicos mediante capa DAO y procedimientos almacenados. |
+| [04:30](https://www.youtube.com/watch?v=kEZhd51uEXk&t=270s) | **Módulo 4 · Establecimientos y Direcciones:** Altas transaccionales, actualizaciones, bajas lógicas y triggers `BEFORE`/`AFTER`. |
+| [07:46](https://www.youtube.com/watch?v=kEZhd51uEXk&t=466s) | **Módulo Externo · Bitácoras de Auditoría:** Trazabilidad de eventos (`INSERT`, `UPDATE`, `DELETE`) sincronizada con MySQL. |
 
 ---
 
@@ -75,7 +95,7 @@ Sigue estos pasos después de aceptar la invitación al repositorio:
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/Not-Abad/SIACC-INEGI
+git clone [https://github.com/Not-Abad/SIACC-INEGI](https://github.com/Not-Abad/SIACC-INEGI)
 cd SIACC-INEGI
 ```
 
@@ -129,8 +149,8 @@ En Windows también puedes dar doble clic en `abrir_siacc.bat`. Cada módulo se 
 
 ## Módulos Principales del Sistema
 
-* **1.- Geografía y Territorialidad (Estado, Municipio, Localidad):**  Consultas y catálogos territoriales con filtros por rangos (BETWEEN).
-* **2.- Infraestructura Urbana (Vialidad, det_Vialidad, Asentamiento):**  Gestión de tipos de vialidad y asentamientos.
+* **1.- Geografía y Territorialidad (Estado, Municipio, Localidad):** Consultas y catálogos territoriales con filtros por rangos (BETWEEN).
+* **2.- Infraestructura Urbana (Vialidad, det_Vialidad, Asentamiento):** Gestión de tipos de vialidad y asentamientos.
 * **3.- Clasificación Económica (Actividad):** Altas, consultas y actualización de giros económicos mediante procedimientos almacenados.
 * **4.- Núcleo de Establecimientos y Direcciones (Establecimiento, Direccion):** Pantallas completas para Almacenar (con validación de llaves foráneas), Consultar (vistas con múltiples JOIN), Actualizar y Eliminar (bajas controladas) locales comerciales, más altas de direcciones y giros.
 * **Módulo externo · Bitácoras:** consulta de solo lectura de las 3 bitácoras de auditoría (infraestructura, actividades y establecimientos) que llenan los triggers. Las bitácoras ya no aparecen dentro de los módulos 2, 3 y 4.
